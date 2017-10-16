@@ -21,3 +21,19 @@ if the height of the view is set to `wrap_content`, the view will automatically 
 In order to use the YouTubePlayer you need to initialize it. Call `YouTubePlayerView.initialize(YouTubePlayerInitListener listener, boolean handleNetworkEvents)` to do so.
 
 This methods takes in a [YouTubePlayerInitListener](https://github.com/PierfrancescoSoffritti/Android-YouTube-Player/blob/master/YouTubePlayer/src/main/java/com/pierfrancescosoffritti/youtubeplayer/player/YouTubePlayerInitListener.java) and a boolean. The boolean is used to tell the library whether it should handle network events or not, read more about network events [here](https://github.com/PierfrancescoSoffritti/Android-YouTube-Player/wiki/Network-events).
+
+## Full screen
+
+You can use this View to set the player full screen or not, using these methods
+
+```
+YouTubePlayerView.enterFullScreen();
+YouTubePlayerView.exitFullScreen();
+YouTubePlayerView.isFullScreen();
+YouTubePlayerView.toggleFullScreen();
+```
+You can also add listeners to get notified when the enters or exits full screen mode
+```
+YouTubePlayerView.addFullScreenListener(YouTubePlayerFullScreenListener fullScreenListener);
+YouTubePlayerView.removeFullScreenListener(@NonNull YouTubePlayerFullScreenListener fullScreenListener);
+```
