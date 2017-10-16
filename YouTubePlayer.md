@@ -1,4 +1,4 @@
-The YouTubePlayer is the actual player component in the library, it is responsible for controlling the playback. You can see its contract [here](https://github.com/PierfrancescoSoffritti/Android-YouTube-Player/blob/master/YouTubePlayer/src/main/java/com/pierfrancescosoffritti/youtubeplayer/player/YouTubePlayer.java).
+The YouTubePlayer is the component in the library responsible for controlling the playback. You can see its contract [here](https://github.com/PierfrancescoSoffritti/Android-YouTube-Player/blob/master/YouTubePlayer/src/main/java/com/pierfrancescosoffritti/youtubeplayer/player/YouTubePlayer.java).
 
 You can only get a reference to the YouTubePlayer when initializing the YouTubePlayerView.
 
