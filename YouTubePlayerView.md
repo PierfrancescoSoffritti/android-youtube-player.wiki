@@ -45,7 +45,7 @@ It's important to keep in mind the the library is not responsible for changing t
 ## UI
 If you want to interact with the UI of the player you need to get a reference to the PlayerUIController from the YouTubePlayerView by calling this method
 ```
-PlayerUIController YouTubePlayerView .getPlayerUIController();
+PlayerUIController YouTubePlayerView.getPlayerUIController();
 ```
 You can read more about PlayerUIController [here](https://github.com/PierfrancescoSoffritti/Android-YouTube-Player/wiki/PlayerUIController).
 
