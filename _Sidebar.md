@@ -1,4 +1,4 @@
-# Overview
+# Wiki index
 **[[Home]]**
 
 **[[Quick start]]**
