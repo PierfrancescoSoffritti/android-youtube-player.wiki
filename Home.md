@@ -67,4 +67,4 @@ youTubePlayerView.initialize(new YouTubePlayerInitListener() {
     }
 }, true);
 ```
-In this example I am loading a new video as soon as the player is ready.
+In this example I am loading a new video as soon as the player is ready. A more detailed explanation on how to use the library is given in the other pages of this wiki.
