@@ -38,3 +38,13 @@ YouTubePlayerView.addFullScreenListener(YouTubePlayerFullScreenListener fullScre
 YouTubePlayerView.removeFullScreenListener(@NonNull YouTubePlayerFullScreenListener fullScreenListener);
 ```
 It's important to keep in mind the the library is not responsible for changing the orientation of your Activity, that's up to you. [The sample app](https://github.com/PierfrancescoSoffritti/Android-YouTube-Player/blob/master/sample/src/main/java/com/pierfrancescosoffritti/youtubeplayersample/MainActivity.java) contains an example of the logic you may need in your Activity to handle orientation changes.
+
+## Release YouTubePlayer
+Remember to release the YouTubePlayer when you're done with it.
+```
+@Override
+public void onDestroy() {
+    super.onDestroy();
+    youTubePlayerView.release();
+}
+```
