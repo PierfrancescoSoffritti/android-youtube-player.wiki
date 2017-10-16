@@ -5,3 +5,9 @@ You can only get a reference to the YouTubePlayer when initializing the YouTubeP
 ## Events
 During its existence the player will constantly launch events, you can easily listen to all of them adding a [YouTubePlayerListener](https://github.com/PierfrancescoSoffritti/Android-YouTube-Player/blob/master/YouTubePlayer/src/main/java/com/pierfrancescosoffritti/youtubeplayer/player/YouTubePlayerListener.java) to it (or an AbstractYouTubePlayerListener, if you don't want to implement all the methods of the interface).
 
+To do that use these methods
+```
+YouTubePlayer.addListener(YouTubePlayerListener listener);
+YouTubePlayer.removeListener(YouTubePlayerListener listener);
+```
+
