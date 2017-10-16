@@ -7,4 +7,6 @@
 
 **[[YouTubePlayer]]**
 
+**[[PlayerUIController]]**
+
 **[[Network events]]**
