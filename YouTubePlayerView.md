@@ -1,0 +1,22 @@
+YouTubePlayerView is the access point to the library.
+
+You need to add the view to your layout first.
+
+```
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical" >
+
+    <com.pierfrancescosoffritti.youtubeplayer.player.YouTubePlayerView
+        android:id="@+id/youtube_player_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+</LinearLayout>
+```
+
+if the height of the view is set to `wrap_content`, the view will automatically have an aspect ratio of 16:9, so that the videos won't look bad.
+
+In order to use the YouTubePlayer you need 1st to initialize it. Call `YouTubePlayerView.initialize(YouTubePlayerInitListener listener, boolean handleNetworkEvents)` to do so.
+This methods takes in a [YouTubePlayerInitListener](https://github.com/PierfrancescoSoffritti/Android-YouTube-Player/blob/master/YouTubePlayer/src/main/java/com/pierfrancescosoffritti/youtubeplayer/player/YouTubePlayerInitListener.java) and a boolean. The boolean is used to tell the library whether it should handle network events or not, read more here [Network events](https://github.com/PierfrancescoSoffritti/Android-YouTube-Player/wiki/Network-events).
