@@ -1,5 +1,10 @@
 The PlayerUIController is responsible for controlling the UI of the player. You can see its contract [here](https://github.com/PierfrancescoSoffritti/Android-YouTube-Player/blob/master/YouTubePlayer/src/main/java/com/pierfrancescosoffritti/youtubeplayer/ui/PlayerUIController.java).
 
+You can get a reference to the PlayerUIController from the YouTubePlayerView by calling this method
+```
+PlayerUIController YouTubePlayerView.getPlayerUIController();
+```
+
 ## Live videos
 If you want to play live videos you must setup the UI accordingly by calling this method
 ```
