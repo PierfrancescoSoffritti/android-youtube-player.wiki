@@ -5,4 +5,6 @@
 
 **[[YouTubePlayerView]]**
 
+**[[YouTubePlayer]]**
+
 **[[Network events]]**
