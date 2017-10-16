@@ -1,3 +1,5 @@
+This wiki explains how to use the Android-YouTube-Player library, feel free to contribute to make it better.
+
 # Getting started
 
 To get started using AndroidYouTubePlayer simply add the dependency to your module-level gradle file.
