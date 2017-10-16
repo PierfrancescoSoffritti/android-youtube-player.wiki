@@ -18,9 +18,12 @@ You need to add the view to your layout first.
 
 if the height of the view is set to `wrap_content`, the view will automatically have an aspect ratio of 16:9, so that the videos won't look bad.
 
+## Initialization
 In order to use the YouTubePlayer you need to initialize it. Call `YouTubePlayerView.initialize(YouTubePlayerInitListener listener, boolean handleNetworkEvents)` to do so.
 
 This methods takes in a [YouTubePlayerInitListener](https://github.com/PierfrancescoSoffritti/Android-YouTube-Player/blob/master/YouTubePlayer/src/main/java/com/pierfrancescosoffritti/youtubeplayer/player/YouTubePlayerInitListener.java) and a boolean. The boolean is used to tell the library whether it should handle network events or not, read more about network events [here](https://github.com/PierfrancescoSoffritti/Android-YouTube-Player/wiki/Network-events).
+
+YouTubePlayerInitListener.onInitSuccess(YouTubePlayer) is called with an initialized instance of the YouTubePlayer, read more about it [here](https://github.com/PierfrancescoSoffritti/Android-YouTube-Player/wiki/YouTubePlayer).
 
 ## Full screen
 
