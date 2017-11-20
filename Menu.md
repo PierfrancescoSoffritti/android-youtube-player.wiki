@@ -5,6 +5,7 @@ You can use this methods to control the button's behavior:
 void showMenuButton(boolean show);
 void setCustomMenuButtonClickListener(@NonNull View.OnClickListener customMenuButtonClickListener);
 ```
+By default the menu icon is not visible.
 
 The default `OnClickListener` calls the method `show()` of the `YouTubePlayerMenu`.
 
