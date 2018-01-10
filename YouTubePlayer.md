@@ -14,19 +14,15 @@ YouTubePlayer.removeListener(YouTubePlayerListener listener);
 ## Player state
 The player has a state, that changes accordingly to the playback. The states in which the player can be are the same of the YouTube [IFrame Player API](https://developers.google.com/youtube/iframe_api_reference#Playback_status).
 
-int UNKNOWN = -10;
+`int UNKNOWN = -10;`
+`int UNSTARTED = -1;`
+`int ENDED = 0;`
+`int PLAYING = 1;`
+`int PAUSED = 2;`
+`int BUFFERING = 3;`
+`int VIDEO_CUED = 5;`
 
-int UNSTARTED = -1;
-
-int ENDED = 0;
-
-int PLAYING = 1;
-
-int PAUSED = 2;
-
-int BUFFERING = 3;
-
-int VIDEO_CUED = 5;
+The constants definition can be found [here](https://github.com/PierfrancescoSoffritti/Android-YouTube-Player/blob/master/YouTubePlayer/src/main/java/com/pierfrancescosoffritti/youtubeplayer/player/PlayerConstants.java). Is recommended to use the constants definition instead of the integer values.
 
 Is possible to retrieve the current state of the player using the `int getCurrentState()` method.
 
