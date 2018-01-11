@@ -12,7 +12,7 @@ If you want to use this method you need to find the title of the video somewhere
 ## Live videos
 If you want to play live videos you must setup the UI accordingly by calling this method
 ```
-PlayerUIController.enableLiveVideoIndicator(boolean);
+PlayerUIController.enableLiveVideoUI(boolean);
 ```
 Unfortunately there is no way for the player to recognize if it is playing a live video or not, therefore is up to the developer to change the UI accordingly.
 
