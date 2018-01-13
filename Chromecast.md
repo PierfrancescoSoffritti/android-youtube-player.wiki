@@ -1,0 +1,1 @@
+Chromecast support is currently being build on [this separate project](https://github.com/PierfrancescoSoffritti/ChromecastYouTubeSample). Stay tuned for more info.
