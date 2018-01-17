@@ -31,3 +31,5 @@ You can also change the behavior of the full screen button, in case your app req
 ```
 PlayerUIController.setCustomFullScreenButtonListener(OnClickListener);
 ```
+
+Another way to add custom actions to the UI is with the methods `addView(View view)` and `removeView(View view)`. The provided View will be added to the top of the player (where the eventual menu and video title are).
