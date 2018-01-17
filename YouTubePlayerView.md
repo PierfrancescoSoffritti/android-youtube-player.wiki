@@ -58,7 +58,7 @@ public void onDestroy() {
     youTubePlayerView.release();
 }
 ```
-YouTubePlayerView implements the LifecycleObserver interface, therefore if added as an observer of your Activity/Fragment lifecycle, the `release()` method will be called automatically.
+YouTubePlayerView implements the LifecycleObserver interface, therefore if added as an observer of your Activity/Fragment's lifecycle, the `release()` method will be called automatically.
 ```
-this.getLifecycle().addObserver(youTubePlayerView);
+lifecycleOwner.getLifecycle().addObserver(youTubePlayerView);
 ```
