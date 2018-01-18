@@ -23,7 +23,7 @@ In order to use the YouTubePlayer you need to initialize it. Call `YouTubePlayer
 
 This methods takes in a [YouTubePlayerInitListener](https://github.com/PierfrancescoSoffritti/Android-YouTube-Player/blob/master/YouTubePlayer/src/main/java/com/pierfrancescosoffritti/youtubeplayer/player/YouTubePlayerInitListener.java) and a boolean. The boolean parameter is used to tell the library whether it should handle network events or not, read more about network events [here](https://github.com/PierfrancescoSoffritti/Android-YouTube-Player/wiki/Network-events).
 
-YouTubePlayerInitListener.onInitSuccess(YouTubePlayer) will receive an initialized instance of the YouTubePlayer. The YouTubePlayer is the object responsible for the playback of YouTube videos, read more about it [here](https://github.com/PierfrancescoSoffritti/Android-YouTube-Player/wiki/YouTubePlayer).
+The callback `YouTubePlayerInitListener.onInitSuccess(YouTubePlayer)` will be called by the library. The argument is a reference to the initialized YouTubePlayer. The YouTubePlayer is the object responsible for the playback of YouTube videos, read more about it [here](https://github.com/PierfrancescoSoffritti/Android-YouTube-Player/wiki/YouTubePlayer).
 
 ## Full screen
 
