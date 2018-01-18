@@ -1,4 +1,4 @@
-This library is capable of handling network events, using an internal BroadcastReceiver. You can choose to use it or not when you are initializing the player. Call `YouTubePlayerView.initialize(..., **true**)` to let the library register its BroadcastReceiver or call `YouTubePlayerView.initialize(..., **false**)` if you prefer to use your own.
+This library is capable of handling network events, using an internal BroadcastReceiver. You can choose to use it or not when you are initializing the player. Call `YouTubePlayerView.initialize(..., true)` to let the library register its BroadcastReceiver or call `YouTubePlayerView.initialize(..., false)` if you prefer to use your own.
 
 Internally the library is already capable of consistently handle cases in which the connection goes off and the playback can't continue, or cases in which the connection goes off while the player is in the process of initialization.
 
