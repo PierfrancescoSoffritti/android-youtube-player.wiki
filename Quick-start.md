@@ -77,3 +77,4 @@ In this example I am loading a new video as soon as the player is ready. A more 
 
 Is important that the Activity containing the [YouTubePlayerView](https://github.com/PierfrancescoSoffritti/Android-YouTube-Player/wiki/YouTubePlayerView) is hardware accelerated. This option is enabled by default.
 If you need to disable hardware acceleration in your application, you can enable it at the Activity level, as explained [here](https://developer.android.com/guide/topics/graphics/hardware-accel.html).
+Disabling hardware acceleration on the Activity containing YouTubePlayerView may result in some weird behavior, the one I have observed so far prevents the video feed of YouTube videos from being rendered, while the audio is playing normally.
