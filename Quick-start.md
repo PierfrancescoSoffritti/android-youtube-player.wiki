@@ -72,10 +72,3 @@ The playback of the videos is handled by the `YouTubePlayer`. You must use that 
 The UI of the player is handled by a [PlayerUIController](https://github.com/PierfrancescoSoffritti/Android-YouTube-Player/wiki/PlayerUIController), in order to interact with it you must get its reference from the `YouTubePlayerView`
 
 In this example I am loading a new video as soon as the player is ready. A more detailed explanation on how to use the library is given in the other pages of this wiki.
-
-### Hardware acceleration
-
-Is important that the Activity containing the [YouTubePlayerView](https://github.com/PierfrancescoSoffritti/Android-YouTube-Player/wiki/YouTubePlayerView) is hardware accelerated. This option is enabled by default.
-If you need to disable hardware acceleration in your application, you can enable it at the Activity level, as explained [here](https://developer.android.com/guide/topics/graphics/hardware-accel.html).
-
-Disabling hardware acceleration on the Activity containing YouTubePlayerView may result in some weird behavior, the one I have observed so far prevents the video feed of YouTube videos from being rendered, while the audio is playing normally.
