@@ -15,7 +15,7 @@ allprojects {
 Add this to your module-level `build.gradle`:
 ```
 dependencies {
-  compile 'com.github.PierfrancescoSoffritti:AndroidYouTubePlayer:4.1.4'
+  compile 'com.github.PierfrancescoSoffritti:AndroidYouTubePlayer:4.1.6'
 }
 ```
 
