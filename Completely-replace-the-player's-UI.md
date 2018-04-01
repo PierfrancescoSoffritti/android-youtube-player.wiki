@@ -6,4 +6,19 @@ This method takes in the id of a layout resource. The method returns the View ob
 
 After calling this method, the default [PlayerUIController](https://github.com/PierfrancescoSoffritti/Android-YouTube-Player/wiki/PlayerUIController) won't be available anymore. Calling `YouTubePlayerView.getPlayerUIController()` will throw an exception.
 
-The user of the library is now required to manage his custom UI with his own code. Meaning: you should write your own PlayerUIController and manage the UI from there. A simple but complete example can be seen [here](https://github.com/PierfrancescoSoffritti/Android-YouTube-Player/tree/master/sample/src/main/java/com/pierfrancescosoffritti/androidyoutubeplayersample/examples/customUIExample), I recommend you take a few minutes to read it, it should be trivial to understand.
+The user of the library is now required to manage his custom UI with his own code. Meaning: you should write your own PlayerUIController and manage the UI from there. A simple but complete example can be seen [here, in the sample app](https://github.com/PierfrancescoSoffritti/Android-YouTube-Player/tree/master/sample/src/main/java/com/pierfrancescosoffritti/androidyoutubeplayersample/examples/customUIExample), I recommend you take a few minutes to read it, it should be trivial to understand.
+
+Example (taken from sample app):
+
+```
+View customPlayerUI = youTubePlayerView.inflateCustomPlayerUI(R.layout.custom_player_ui);
+
+youTubePlayerView.initialize(youTubePlayer -> {
+
+  CustomPlayerUIController customPlayerUIController = new CustomPlayerUIController(this, customPlayerUI, youTubePlayer, youTubePlayerView);
+  youTubePlayer.addListener(customPlayerUIController);
+  youTubePlayerView.addFullScreenListener(customPlayerUIController);
+
+  // ...
+}, true);
+```
