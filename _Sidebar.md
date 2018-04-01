@@ -9,6 +9,8 @@
 
 **[[PlayerUIController]]**
 
+**[[Completely replace the player's UI]]**
+
 **[[Menu]]**
 
 **[[Network events]]**
