@@ -1,4 +1,4 @@
-Starting from version 5.0.0 it is possible to completely customize the player's UI.
+Starting from version 5.0.0 it is possible to completely replace the player's UI.
 
 [YouTubePlayerView](https://github.com/PierfrancescoSoffritti/Android-YouTube-Player/wiki/YouTubePlayerView) has a new method: `View inflateCustomPlayerUI(@LayoutRes int customPlayerUILayoutID)`.
 
