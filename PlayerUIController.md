@@ -7,7 +7,7 @@ PlayerUIController YouTubePlayerView.getPlayerUIController();
 ## Show video title in the player
 PlayerUIController exposes a method called `setVideoTitle(String videoTitle)`.
 
-If you want to use this method you need to find the title of the video somewhere. The recommended approach is to use the [YouTube Data API](https://developers.google.com/youtube/v3/docs/)  to fetch the video title from the video id. You can see an example in the method `setVideoTitle(PlayerUIController playerUIController, String videoId)` from the [sample app](https://github.com/PierfrancescoSoffritti/Android-YouTube-Player/blob/master/sample/src/main/java/com/pierfrancescosoffritti/youtubeplayersample/MainActivity.java).
+If you want to use this method you need to find the title of the video somewhere. The recommended approach is to use the [YouTube Data API](https://developers.google.com/youtube/v3/docs/)  to fetch the video title from the video id. You can see an example in the method `setVideoTitle(PlayerUIController playerUIController, String videoId)` from the [sample app](https://github.com/PierfrancescoSoffritti/Android-YouTube-Player/blob/master/sample/src/main/java/com/pierfrancescosoffritti/androidyoutubeplayersample/examples/basicExample/BasicExampleActivity.java).
 
 ## Live videos
 If you want to play live videos you must setup the UI accordingly by calling this method
