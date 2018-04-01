@@ -9,7 +9,7 @@
 
 **[[PlayerUIController]]**
 
-**[[Completely replace the player's UI]]**
+**[[Replace the player's UI]]**
 
 **[[Menu]]**
 
