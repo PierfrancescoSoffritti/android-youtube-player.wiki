@@ -40,7 +40,7 @@ You can also add listeners to get notified when the enters or exits full screen 
 YouTubePlayerView.addFullScreenListener(YouTubePlayerFullScreenListener fullScreenListener);
 YouTubePlayerView.removeFullScreenListener(@NonNull YouTubePlayerFullScreenListener fullScreenListener);
 ```
-It's important to keep in mind the the library is not responsible for changing the orientation of your Activity, that's up to you. [The sample app](https://github.com/PierfrancescoSoffritti/Android-YouTube-Player/blob/master/sample/src/main/java/com/pierfrancescosoffritti/youtubeplayersample/MainActivity.java) contains an example of the logic you may need in your Activity to handle orientation changes.
+It's important to keep in mind the the library is not responsible for changing the orientation of your Activity, that's up to you. [The sample app](https://github.com/PierfrancescoSoffritti/Android-YouTube-Player/blob/master/sample/src/main/java/com/pierfrancescosoffritti/androidyoutubeplayersample/examples/basicExample/BasicExampleActivity.java) contains an example of the logic you may need in your Activity to handle orientation changes.
 
 ## UI
 If you want to interact with the UI of the player you need to get a reference to the PlayerUIController from the YouTubePlayerView by calling this method
