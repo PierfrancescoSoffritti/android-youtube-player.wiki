@@ -23,3 +23,7 @@ youTubePlayerView.initialize(youTubePlayer -> {
 }, true);
 ```
 A post on this topic is available [here](https://medium.com/@soffritti.pierfrancesco/customize-android-youtube-players-ui-9f32da9e8505).
+
+Sample app example:
+
+![Sample app example](https://media.giphy.com/media/SradsoNdy1DNVGHGy5/giphy.gif)
