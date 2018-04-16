@@ -62,6 +62,6 @@ YouTubePlayerView implements the LifecycleObserver interface, therefore if added
 ```
 lifecycleOwner.getLifecycle().addObserver(youTubePlayerView);
 ```
-Adding `YouTubePlayerView` as an observer to a lifecycle will also automatically cause the player to pause the playback when the Activity/Fragment is paused.
+Adding `YouTubePlayerView` as an observer to a lifecycle will also automatically cause the player to pause the playback when the Activity/Fragment stops (not when it pauses, to better support multi-window applications).
 
 If you want your app to keep playing even when the Activity/Fragment is paused (remember that this behaviour is not allowed, if you want to publish your app on the PlayStore), just don't register it as a lifecycle observer. But remember to manually call `release()` when the Activity/Fragment is destroyed.
