@@ -10,9 +10,9 @@ Disabling hardware acceleration on the Activity containing `YouTubePlayerView` m
 
 With this library is easy to play YouTube videos when the app is not visible, just don't pause the video when the Activity is being paused or stopped.
 
-Adding `YouTubePlayerView` as an observer to a lifecycle will automatically cause the player to pause the playback when the Activity/Fragment is paused.
+Adding `YouTubePlayerView` as an observer to a lifecycle will automatically cause the player to pause the playback when the Activity/Fragment stops.
 
-Therefore if you want your app to keep playing even when the Activity/Fragment is paused, just don't register it as a lifecycle observer. But remember to manually call `YouTubePlayerView.release()` when the Activity/Fragment is destroyed.
+Therefore if you want your app to keep playing even when the Activity/Fragment is paused/stopped, just don't register it as a lifecycle observer. But remember to manually call `YouTubePlayerView.release()` when the Activity/Fragment is destroyed.
 
 Remember that this behavior is against [YouTube terms of service](https://developers.google.com/youtube/terms/api-services-terms-of-service), therefore if you decide to allow background playback you won't be able to publish your app to the Play Store. This could be useful only if you plan to build the app for your self or if you plan to distribute it through different channels.
 
