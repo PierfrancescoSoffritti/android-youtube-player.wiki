@@ -8,4 +8,4 @@ YouTubePlayer.addListener(YouTubePlayerListener listener);
 YouTubePlayer.removeListener(YouTubePlayerListener listener);
 ```
 
-For more information on each method defined in the `YouTubePlayerListener` interface, please refer to the documentation [here](https://github.com/PierfrancescoSoffritti/Android-YouTube-Player/blob/master/YouTubePlayer/src/main/java/com/pierfrancescosoffritti/youtubeplayer/player/YouTubePlayerListener.java).
+For more information on the methods defined in the `YouTubePlayerListener` interface, please refer to the documentation defined above each method [here](https://github.com/PierfrancescoSoffritti/Android-YouTube-Player/blob/master/YouTubePlayer/src/main/java/com/pierfrancescosoffritti/youtubeplayer/player/YouTubePlayerListener.java).
