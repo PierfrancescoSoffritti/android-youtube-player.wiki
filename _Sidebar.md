@@ -7,6 +7,8 @@
 
 **[[YouTubePlayer]]**
 
+**[[YouTubePlayerListener]]**
+
 **[[PlayerUIController]]**
 
 **[[Replace the player's UI]]**
