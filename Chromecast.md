@@ -1,1 +1,1 @@
-Chromecast support is currently being build on [this separate project](https://github.com/PierfrancescoSoffritti/ChromecastYouTubeSample). More info soon, stay tuned.
+Chromecast support is currently being build on [this separate project](https://github.com/PierfrancescoSoffritti/chromecast-youtube-player). More info soon, stay tuned.
