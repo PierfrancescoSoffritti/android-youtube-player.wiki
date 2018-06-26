@@ -19,7 +19,7 @@ The player has a state, that changes accordingly to the playback. The states in 
 ### YouTubePlayerTracker
 `YouTubePlayerTracker` is an utility provided by the library to easily keep track of a `YouTubePlayer`'s state.
 
-`YouTubePlayerTracker` is a `YouTubePlayerListener`, in order to use it you need to add it a listener of the `YouTubePlayer`
+`YouTubePlayerTracker` is a `YouTubePlayerListener`, in order to use it you need to add it as a listener to the `YouTubePlayer`
 
 You can then use it to get the player's state and various information about the video that is being played.
 
