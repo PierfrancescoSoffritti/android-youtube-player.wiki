@@ -1,8 +1,10 @@
-Starting from version 5.0.0 it is possible to completely replace the player's UI.
+`YouTubePlayerView`'s method
+```
+View inflateCustomPlayerUI(@LayoutRes int customUILayoutID)
+```
+can be used to replace the default UI of the player.
 
-[YouTubePlayerView](https://github.com/PierfrancescoSoffritti/Android-YouTube-Player/wiki/YouTubePlayerView) has a new method: `View inflateCustomPlayerUI(@LayoutRes int customUILayoutID)`.
-
-This method takes in the id of a layout resource. The method returns the View object corresponding to the inflated layout. The default UI of the player gets removed and replaced with the new UI.
+This method takes in the id of a layout resource. The method returns the View object corresponding to the inflated layout. The default UI of the player is removed and replaced with the new UI.
 
 After calling this method, the default [PlayerUIController](https://github.com/PierfrancescoSoffritti/Android-YouTube-Player/wiki/PlayerUIController) won't be available anymore. Calling `YouTubePlayerView.getPlayerUIController()` will throw an exception.
 
