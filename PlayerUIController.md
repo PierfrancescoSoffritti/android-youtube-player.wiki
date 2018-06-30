@@ -1,3 +1,6 @@
+### The documentation has been moved in the [readme of the project](https://github.com/PierfrancescoSoffritti/android-youtube-player#table-of-contents-core). This wiki is outdated.
+---
+
 The PlayerUIController is responsible for controlling the UI of a `YouTubePlayer`.
 
 You can get a reference to the `PlayerUIController` from the `YouTubePlayerView`
