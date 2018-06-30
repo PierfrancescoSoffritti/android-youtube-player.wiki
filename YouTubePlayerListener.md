@@ -1,3 +1,6 @@
+### The documentation has been moved in the [readme of the project](https://github.com/PierfrancescoSoffritti/android-youtube-player#table-of-contents-core). This wiki is outdated.
+---
+
 A [YouTubePlayerListener](https://github.com/PierfrancescoSoffritti/Android-YouTube-Player/blob/master/YouTubePlayer/src/main/java/com/pierfrancescosoffritti/youtubeplayer/player/YouTubePlayerListener.java) is used to receive events from a [YouTubePlayer](https://github.com/PierfrancescoSoffritti/Android-YouTube-Player/wiki/YouTubePlayer).
 
 During its existence a `YouTubePlayer` will constantly launch events, you can listen to them by adding a `YouTubePlayerListener` to the `YouTubePlayer`.
