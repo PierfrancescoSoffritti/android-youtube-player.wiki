@@ -1,3 +1,6 @@
+### The documentation has been moved in the [readme of the project](https://github.com/PierfrancescoSoffritti/android-youtube-player#table-of-contents-core). This wiki is outdated.
+---
+
 You can use these methods to control the menu's behavior:
 ``` 
 PlayerUIController.showMenuButton(boolean show);
