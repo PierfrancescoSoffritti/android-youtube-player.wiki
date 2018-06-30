@@ -1,3 +1,6 @@
+### The documentation has been moved in the [readme of the project](https://github.com/PierfrancescoSoffritti/android-youtube-player#table-of-contents-core). This wiki is outdated.
+---
+
 This wiki explains how to use the Android-YouTube-Player library, feel free to contribute to make it better.
 
 To get started using AndroidYouTubePlayer simply add the dependency to your module-level gradle file.
