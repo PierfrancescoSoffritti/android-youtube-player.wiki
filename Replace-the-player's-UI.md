@@ -1,3 +1,6 @@
+### The documentation has been moved in the [readme of the project](https://github.com/PierfrancescoSoffritti/android-youtube-player#table-of-contents-core). This wiki is outdated.
+---
+
 `YouTubePlayerView`'s method
 ```
 View inflateCustomPlayerUI(@LayoutRes int customUILayoutID)
